@@ -300,6 +300,12 @@ Run hundreds of moderated interviews overnight with AI. Get deep customer insigh
 <br />
 
 ## AI Agents
+### x402.fored.id
+
+Production catalog of 366 pay-per-call HTTP 402 (`x402` v2, Base Mainnet USDC) DevSecOps, DNS/TLS, GitHub supply-chain & SEO audit APIs with a remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) and free 10-second web scanner ([fored.id/audit](https://fored.id/audit)).
+
+[https://x402.fored.id/](https://x402.fored.id/)
+
 ### AI Agent Store
 <img align="left" width="240" src="https://thataicollection.com/img/screenshots/screenshot-ai-agent-store.webp" alt="AI Agent Store">
 
