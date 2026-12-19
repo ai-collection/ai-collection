@@ -419,7 +419,8 @@ Genspark is your all-in-one AI workspace. Slides, docs, images, video, code, and
 
 ---
 
-## AI Art & Illustration
+## AI Art
+- [LookPose AI](https://lookposeai.com/) - Visual AI fashion pose lookbook studio (445+ poses, 240+ outfits across 5 body shapes, 100+ studio models) and privacy-first Chrome virtual try-on extension. & Illustration
 ### Canvora
 <img align="left" width="240" src="https://thataicollection.com/img/screenshots/screenshot-creativepixel.webp" alt="Canvora">
 
