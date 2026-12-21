@@ -662,6 +662,16 @@ AI Undetect:Best free AI Detection Remover, AI Rewriter, Rewording Tool & Anti A
 ---
 
 ## AI Song & Music Generator
+### Photeo
+
+#### Photeo — Photo to Song AI Music Studio, Falling-Notes Piano & 24/7 Open Radio
+
+[Visit](https://photeo.fm)
+
+Turn any photo or prompt into a full studio song in 30 seconds across 45+ languages (including Swiss German & Rumantsch), practice with playable vector sheet music & Synthesia-style falling notes, stream 13 ad-free 24/7 radio channels, or connect directly via MCP (`https://photeo.fm/mcp`).
+
+<br />
+
 ### BeatViz Ai Music Video Generator
 <img align="left" width="240" src="https://thataicollection.com/img/screenshots/screenshot-beatviz-ai-music-video-generator.webp" alt="BeatViz Ai Music Video Generator">
 
