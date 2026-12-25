@@ -1278,6 +1278,12 @@ AI-powered 3D asset creation service delivering fast, production-ready 3D assets
 
 <br />
 
+#### Sculta Studio | Browser Pure-Rust WebAssembly 3D CAD & Cloud MCP
+
+[Visit](https://sculta.org/)
+
+Browser-based parametric 3D CAD workbench powered by the open-source pure-Rust `sculta-3d` WebAssembly engine with free local editing, STL repair, watertight STL/STEP/3MF/GLB exports, AI 3D sculpting, and a remote Streamable HTTP MCP server (`https://sculta.org/mcp`).
+
 
 ### plask
 <img align="left" width="240" src="https://thataicollection.com/img/screenshots/screenshot-plask.webp" alt="plask">
