@@ -300,6 +300,12 @@ Create stunning AI videos and images with Flashloop. Use the latest models like 
 <br />
 
 ## AI Agents
+### TradeMesh AI Commerce & FinOps Agent
+#### Open-source 12-tool Streamable HTTP MCP & REST API + 5,603 free browser-side calculators for e-commerce margins, LLM FinOps & AI agent security
+- Website: https://chenzhiwei951.github.io/
+- RapidAPI Hub: https://rapidapi.com/EthanMarcus/api/trademesh-commerce-and-ai-finops-api
+- GitHub: https://github.com/chenzhiwei951/trademesh-mcp-api
+
 ### AI Agent Store
 <img align="left" width="240" src="https://thataicollection.com/img/screenshots/screenshot-ai-agent-store.webp" alt="AI Agent Store">
 
